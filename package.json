@@ -18,12 +18,14 @@
     "node": ">=22.13.0"
   },
   "dependencies": {
+    "@ai-sdk/openai": "^1.3.24",
     "@mastra/core": "^1.1.0",
     "@mastra/evals": "^1.0.1",
     "@mastra/libsql": "^1.1.0",
     "@mastra/loggers": "^1.0.1",
     "@mastra/memory": "^1.0.1",
     "@mastra/observability": "^1.1.0",
+    "@mastra/pg": "^1.1.0",
     "zod": "4"
   },
   "devDependencies": {
